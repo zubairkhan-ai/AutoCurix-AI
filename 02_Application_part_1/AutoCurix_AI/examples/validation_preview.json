@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "status": "planned",
+  "objective": "Clean dataset invoices.csv and save as tidy.csv and train a classifier on tidy.csv with target paid.",
+  "execution_authorized": false,
+  "constraints": [],
+  "constraint_review_required": false,
+  "dependency_review_required": true,
+  "tasks": [
+    {
+      "id": "task_1",
+      "source": "Clean dataset invoices.csv and save as tidy.csv",
+      "status": "planned"
+    },
+    {
+      "id": "task_2",
+      "source": "and train a classifier on tidy.csv with target paid.",
+      "status": "planned"
+    }
+  ],
+  "steps": [
+    {
+      "id": "task_1:clean_dataset",
+      "capability": "clean_dataset",
+      "domain": "data_science",
+      "arguments": {
+        "file_name": "invoices.csv",
+        "output_name": "tidy.csv"
+      },
+      "permission": "write",
+      "approval_required": true,
+      "contract_version": 1,
+      "contract_hash": "bed72c0bab4e984030a3e3805ea7da344743ec6c0d559cf1916a352d611062c6",
+      "depends_on": [],
+      "task_id": "task_1"
+    },
+    {
+      "id": "task_2:train_classifier",
+      "capability": "train_classifier",
+      "domain": "data_science",
+      "arguments": {
+        "file_name": "tidy.csv",
+        "target": "paid"
+      },
+      "permission": "read",
+      "approval_required": false,
+      "contract_version": 1,
+      "contract_hash": "0fa34df621af3516c92b6432fe99d5e437701a8f96c2616a928f2897ce6b9a7a",
+      "depends_on": [
+        "task_1:clean_dataset"
+      ],
+      "task_id": "task_2"
+    }
+  ],
+  "ambiguous_artifact_dependencies": [],
+  "dependency_evidence": [
+    {
+      "parent": "task_1:clean_dataset",
+      "child": "task_2:train_classifier",
+      "kind": "artifact_identity",
+      "namespace": "dataset",
+      "producer_argument": "output_name",
+      "consumer_argument": "file_name",
+      "identifier": "tidy.csv"
+    }
+  ],
+  "unresolved_dependency_boundaries": []
+}

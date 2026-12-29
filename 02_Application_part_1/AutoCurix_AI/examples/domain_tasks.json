@@ -1,0 +1,17 @@
+[
+  {
+    "source": "Inspect module intake.py",
+    "capability": "inspect_module",
+    "arguments": {"module": "intake.py"}
+  },
+  {
+    "source": "and then search document handbook.md for returns",
+    "capability": "search_document",
+    "arguments": {"document": "handbook.md", "query": "returns"}
+  },
+  {
+    "source": "and then route ticket CX-208 with category retuns",
+    "capability": "route_ticket",
+    "arguments": {"ticket": "CX-208", "category": "retuns"}
+  }
+]

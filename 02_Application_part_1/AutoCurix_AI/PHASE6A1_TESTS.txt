@@ -1,0 +1,59 @@
+PhoenixAI Phase 6A.1 business preview correction | 23 December 2026
+Linux Python 3.12.16 and pytest 9.2.0
+
+Verified with python checks/verify_domains.py in offline mode
+  1070 passed, 1 skipped (live Ollama smoke test), 1 third-party anyio warning
+  117 domain tests passed including 45 new cases
+  All previous automated tests retained.
+
+Failure isolation
+  In 6A.1 three separate scripted responses reproduced upstream_blocked.
+  A new period in the model-written task span, an unnecessary question,
+  and splitting a required label from its action each stopped the preview.
+  The exact Windows model response was absent from the original log.
+  The corrected code validates labelled identifiers and avoids generating
+  spans for this request. Intent confirmation, contract validation, review,
+  policy checks and verification remain mandatory.
+
+The replay used controlled model outputs. No live Qwen run is claimed.
+All six live domain tests were collected. Their expected decisions and
+arguments remain unchanged. The assertion includes compact failure details.
+
+--- Earlier 6A.1 results follow ---
+
+PhoenixAI Phase 6A.1 verification | 22 December 2026
+Environment: Linux, Python 3.12.16, pytest 9.2.0
+
+Offline baseline from the supplied Phase 6A full release
+  python checks/verify_phase6a.py
+  953 passed, 1 skipped
+
+Added tests
+  python -m pytest tests/test_domains.py -q --tb=short
+  72 passed
+
+After the extension
+  python checks/verify_domains.py
+  1025 passed, 1 skipped
+  The skipped test is tests/test_llm_integration.py::test_live_ollama.
+  Both baseline and updated runs logged a third-party anyio pytest deprecation warning.
+
+Offline demonstrations
+  python PhoenixAI_5C_Demo.py             10/10 expected outcomes
+  python PhoenixAI_6A_Demo.py             5/5 expected outcomes
+  python PhoenixAI_Domains_Demo.py        7/7 stages matched
+  The new demo uses actual local files with fixture review decisions.
+  Tests also inject temporary read failures and scripted model responses.
+
+Packaging
+  Tested upgrades from clean Phase 5C and Phase 6A releases. Compared every
+  installed release file with the Full archive. Checked backup contents,
+  preservation of private files, repeat installation, refusal of conflicting
+  changes, wrong working directory, damaged payload, extracted installation
+  and rollback after a controlled mid-install write failure.
+
+Live status
+  No Ollama service was reachable here at 127.0.0.1:11434. The 6 new live
+  cases were collected, not run. No Windows or live Qwen results claimed.
+  To run the complete Qwen2.5:3b checks locally:
+  python checks/verify_domains.py --live

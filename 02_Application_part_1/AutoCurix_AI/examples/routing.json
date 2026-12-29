@@ -1,0 +1,4 @@
+{
+  "returns": {"queue": "CustomerCare", "response_hours": 8},
+  "delivery": {"queue": "Logistics", "response_hours": 4}
+}
