@@ -1,0 +1,4 @@
+Invoice: T10
+Subtotal: 1,000.00
+Tax: 25
+Total: 1,025.00

@@ -1,0 +1,17 @@
+Analyze layout0.csv
+
+Analyze layout1.csv
+
+Analyze layout2.csv
+
+Analyze layout3.csv
+
+Analyze layout4.csv
+
+Analyze layout5.csv
+
+Analyze layout6.csv
+
+Analyze layout7.csv
+
+Research policy in rank131.md
