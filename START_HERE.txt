@@ -1,0 +1,68 @@
+AutoCurix AI Studio 15   |   Local recovery and FailureBench
+
+WINDOWS   •   EXISTING STUDIO 14 OR 13.1
+
+Stop the server with Ctrl+C. Leave the ZIP intact in Downloads. Run from your
+existing project root, the folder containing autocurix.py, phoenix and tests.
+Change the first line if your folder is elsewhere.
+
+Set-Location "$HOME\Downloads\PhoenixAI_comp\PhoenixAI"
+.\.venv\Scripts\Activate.ps1
+python "$HOME\Downloads\AutoCurix_Studio_15.zip"
+python -m pytest tests/test_studio15.py -q
+python -m autocurix
+
+After "Verified" or "already installed", open the printed local address and
+press Ctrl+F5. The installer checks source hashes and backs up replaced files
+next to your project. It leaves your .venv, workspace, SQLite history and
+model configuration in place. Keep the same PHOENIX_WORKSPACE. If local edits
+conflict, keep them and use a fresh copy. Do not merge directories by hand.
+
+FRESH COPY
+
+Extract to a new folder. Open PowerShell in AutoCurix_AI. Python 3.12 recommended.
+
+py -3.12 -m venv .venv
+.\.venv\Scripts\Activate.ps1
+python -m pip install -r requirements.txt -r requirements-dev.txt
+python -m autocurix
+
+The optional requirements-boosting.txt enables tests for extra ML models.
+For reproducibility, the release verification used those optional packages.
+No additional Studio 15 packages are required. Ollama with qwen2.5:3b is
+needed for live model features. The local recovery benchmark runs offline.
+
+DEMO   •   ALL FOUR DOMAINS
+
+Extract the outer verification folder to see the report, results and examples.
+Open verification/studio15/Recovery/GOALS.txt. Upload only the four input files
+in that directory. Treat the sample .py as input data. Do not run it.
+In Agent workspace, paste one goal at a time. For Debug, paste its examples in
+Public search or Python test cases. Leave examples blank for other goals.
+Discover resources, inspect Check each repair step, review and approve.
+Compare with GOALS.txt. Repeat with the Review directory to see four unsafe or
+inconsistent inputs stopped. No mail is sent. For one combined workflow paste
+all four positive goal lines and append the following line
+Then prepare a summary email from all checked results
+Use Local experience with recovery and combined skills enabled. Paste the same
+Python examples in the planner settings and review the plan before approval.
+
+RESULTS AND REPRODUCTION
+
+Read verification/research15/REPORT.md, summary.csv, paired.csv and sensitivity.csv.
+trials.csv contains 10,800 individual observations. TEST_RESULTS.txt summarizes
+release checks. The commands below run from AutoCurix_AI with the venv active.
+Use a new output directory for each run. The probes use disposable workspaces.
+
+python checks/verify_studio15.py --rounds 5
+python checks/benchmark15.py .\run15
+python checks/audit15.py .\run15
+python checks/classifier15.py .\run15\classifier.json
+python checks/verify_phase11.py
+
+Optional live suite on a PC with Ollama running and qwen2.5:3b already installed
+python checks/verify_phase11.py --live
+
+The published results apply to local, reviewed input recovery. The project
+cannot guarantee repairs for unseen faults. Preserve source copies and verify
+drafts before use. Read the research limitations before citing results.

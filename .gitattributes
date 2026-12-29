@@ -1,0 +1,11 @@
+# Preserve release digests and the intentional encodings of input fixtures.
+* text=auto eol=lf
+AutoCurix_AI/** -text -eol
+verification/** -text -eol
+examples/** -text -eol
+apply_autocurix.py -text -eol
+__main__.py -text -eol
+START_HERE.txt -text -eol
+*.png binary
+*.mp4 binary
+*.pdf binary
