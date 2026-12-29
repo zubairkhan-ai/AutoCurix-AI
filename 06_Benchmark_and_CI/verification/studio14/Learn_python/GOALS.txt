@@ -1,0 +1,37 @@
+﻿Use a fresh lab. Run one file at a time in Agent workspace. The final file is the prediction test.
+
+Debug learn0.py
+Arithmetic examples field
+[[2, 3, 5], [1, 1, 2], [-2, 7, 5], [0, 5, 5], [7, -3, 4]]
+
+Debug learn1.py
+Arithmetic examples field
+[[2, 3, 5], [1, 1, 2], [-2, 7, 5], [0, 5, 5], [7, -3, 4]]
+
+Debug learn2.py
+Arithmetic examples field
+[[2, 3, 5], [1, 1, 2], [-2, 7, 5], [0, 5, 5], [7, -3, 4]]
+
+Debug learn3.py
+Arithmetic examples field
+[[2, 3, 5], [1, 1, 2], [-2, 7, 5], [0, 5, 5], [7, -3, 4]]
+
+Debug learn4.py
+Arithmetic examples field
+[[2, 3, 5], [1, 1, 2], [-2, 7, 5], [0, 5, 5], [7, -3, 4]]
+
+Debug learn5.py
+Arithmetic examples field
+[[2, 3, 40], [1, 1, 16], [-2, 7, 40], [0, 5, 40], [7, -3, 32]]
+
+Debug learn6.py
+Arithmetic examples field
+[[2, 3, 45], [1, 1, 18], [-2, 7, 45], [0, 5, 45], [7, -3, 36]]
+
+Debug learn7.py
+Arithmetic examples field
+[[2, 3, 50], [1, 1, 20], [-2, 7, 50], [0, 5, 50], [7, -3, 40]]
+
+Debug learn58.py
+Arithmetic examples field
+[[2, 3, 305], [1, 1, 122], [-2, 7, 305], [0, 5, 305], [7, -3, 244]]

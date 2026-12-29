@@ -1,0 +1,10 @@
+PASS | archive CRC, unique paths, complete source checksums
+PASS | 13_1 local edit rejection, backup, upgrade, reinstall, workspace and .venv preservation, exact installed manifest
+PASS | 14 local edit rejection, backup, upgrade, reinstall, workspace and .venv preservation, exact installed manifest
+PASS | extracted four-domain tests and benchmark audit
+........................................................................ [ 38%]
+........................................................................ [ 76%]
+.............................................                            [100%]
+189 passed in 7.17s
+PASS | 600 distinct held-out inputs, 10800 paired trial receipts. Split, budget, outcomes and complete arm coverage verified.
+PASS | Same inputs through both routes 31902 1 {('analysis', 'recovered'): 8, ('debug', 'recovered'): 8, ('research', 'recovered'): 8, ('invoice', 'recovered'): 8, ('analysis', 'stopped'): 2, ('debug', 'stopped'): 2, ('research', 'stopped'): 2, ('invoice', 'stopped'): 2}

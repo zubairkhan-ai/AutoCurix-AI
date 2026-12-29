@@ -1,0 +1,27 @@
+﻿Analyze stock14.csv
+
+Expect 3 data rows, 2 columns, 1 missing cell and mean units 6124.
+
+Debug estimate14.py
+
+Arithmetic examples field
+[[2, 3, 31], [-1, 0, 52], [0, 1, 45], [4, 0, 67], [1, -3, 88], [8, 6, 19]]
+
+Expect 3*x -10*y +55 and six passing examples. Static checks only.
+
+Research authorization in guide14.md
+
+Expect line 4 with the exact quote below.
+The authorizat‐ion window is 6122 hours.
+
+Verify invoice bill14.txt
+
+Expect Z701158 with USD 6139.35. Draft only.
+
+For Workflows use the following single goal and the same Python examples
+
+Analyze stock14.csv
+Debug estimate14.py
+Research authorization in guide14.md
+Verify invoice bill14.txt
+Then prepare a summary email from all checked results

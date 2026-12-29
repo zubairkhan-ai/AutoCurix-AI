@@ -1,0 +1,19 @@
+﻿Use a fresh lab. Run one file at a time in Agent workspace. The final file is the prediction test.
+
+Analyze learn0.csv
+
+Analyze learn1.csv
+
+Analyze learn2.csv
+
+Analyze learn3.csv
+
+Analyze learn4.csv
+
+Analyze learn5.csv
+
+Analyze learn6.csv
+
+Analyze learn7.csv
+
+Analyze learn58.csv

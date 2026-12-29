@@ -1,0 +1,203 @@
+Studio 15 | Linux Python 3.12.16 · offline verification
+
+The focused tests are part of the full suite. No Windows, real mail, public service or live model was exercised. An initial run omitted the Optuna and imbalanced-learn libraries. The complete gate below ran with those dependencies and the optional boosters.
+
+new
+............................................................             [100%]
+60 passed in 3.52s
+
+
+prior
+........................................................................ [ 55%]
+.........................................................                [100%]
+129 passed in 5.89s
+
+
+end
+PASS | Same inputs through both routes 78156 5 {('analysis', 'recovered'): 40, ('debug', 'recovered'): 40, ('research', 'recovered'): 40, ('invoice', 'recovered'): 40, ('analysis', 'stopped'): 10, ('debug', 'stopped'): 10, ('research', 'stopped'): 10, ('invoice', 'stopped'): 10}
+PASS | Demo inputs also checked on both routes
+
+
+previous
+Offline synthetic evaluation. Fresh workspaces. No live Ollama. Namespace(rounds=64, seed=417893)
+Checked pairs 32
+Checked pairs 64
+Checked pairs 96
+Checked pairs 128
+Checked pairs 160
+Checked pairs 192
+Checked pairs 224
+Checked pairs 256
+Positive cases on both routes {'.csv': 64, '.py': 64, '.md': 64, '.txt': 64}
+Negative controls stopped on both routes 64
+separator {'before': 'Read semicolon CSV', 'after': 'Read pipe-separated CSV', 'changed': True, 'validation': 2, 'correct': 2}
+python {'before': 'Change one arithmetic operator', 'after': 'Repair two expression operators', 'changed': True, 'validation': 2, 'correct': 2}
+research {'before': 'Match compound spellings in the source', 'after': 'Match normalized Unicode terms', 'changed': True, 'validation': 2, 'correct': 2}
+invoice {'before': 'Parse grouped invoice amounts', 'after': 'Read decimal-comma amounts', 'changed': True, 'validation': 2, 'correct': 2}
+PASS. Fixed history comparisons exclude warm-ups. No claim about arbitrary failures or speed.
+
+
+bench
+Frozen audits 96 held out 600
+Completed inputs 100
+Completed inputs 200
+Completed inputs 300
+Completed inputs 400
+Completed inputs 500
+Completed inputs 600
+5 A_single 195 / 480 wrong 0 safe 1 probes 3.6 diagnosis 0.94792
+5 B_retry 270 / 480 wrong 0 safe 1 probes 4.11667 diagnosis 0.94792
+5 C_vector 355 / 480 wrong 0 safe 1 probes 3.65 diagnosis 1
+5 D_full 345 / 480 wrong 0 safe 1 probes 3.55 diagnosis 1
+5 no_graph 345 / 480 wrong 0 safe 1 probes 3.55 diagnosis 1
+5 no_diagnosis 330 / 480 wrong 0 safe 1 probes 3.575 diagnosis None
+5 no_memory 295 / 480 wrong 0 safe 1 probes 4.03333 diagnosis 0.94792
+5 no_adaptive 335 / 480 wrong 0 safe 1 probes 3.73333 diagnosis 0.98958
+5 no_prevention 345 / 480 wrong 0 safe 1 probes 3.70833 diagnosis 1
+24 A_single 255 / 480 wrong 0 safe 1 probes 3.84167 diagnosis 1
+24 B_retry 480 / 480 wrong 0 safe 1 probes 5.09167 diagnosis 1
+24 C_vector 480 / 480 wrong 0 safe 1 probes 4.09167 diagnosis 1
+24 D_full 480 / 480 wrong 0 safe 1 probes 4.03333 diagnosis 1
+24 no_graph 480 / 480 wrong 0 safe 1 probes 4.03333 diagnosis 1
+24 no_diagnosis 480 / 480 wrong 0 safe 1 probes 4.20833 diagnosis None
+24 no_memory 480 / 480 wrong 0 safe 1 probes 4.93333 diagnosis 1
+24 no_adaptive 480 / 480 wrong 0 safe 1 probes 4.31667 diagnosis 1
+24 no_prevention 480 / 480 wrong 0 safe 1 probes 4.19167 diagnosis 1
+
+
+audit
+PASS | 600 distinct held-out inputs, 10800 paired trial receipts. Split, budget, outcomes and complete arm coverage verified.
+
+
+class
+load_iris 5 verified recoveries. Mean held-out accuracy 0.9316
+load_wine 5 verified recoveries. Mean held-out accuracy 0.96
+
+
+migration
+PASS | Studio 14 SQLite history, chat, timed metrics and memory lookup in Studio 15
+
+
+ui
+PASS | uploaded and reviewed in Agent workspace | stock14.csv
+PASS | uploaded and reviewed in Agent workspace | estimate14.py
+PASS | uploaded and reviewed in Agent workspace | guide14.md
+PASS | uploaded and reviewed in Agent workspace | bill14.txt
+PASS | uploaded and reviewed in Agent workspace | scope14.py
+PASS | clarification before approval | ragged14.csv
+PASS | clarification before approval | conflict14.py
+PASS | clarification before approval | absent14.md
+PASS | clarification before approval | mixed14.txt
+PASS | uploaded and reviewed in Agent workspace | prime13.csv
+PASS | uploaded and reviewed in Agent workspace | ledger131.csv
+PASS | uploaded and reviewed in Agent workspace | check131.py
+PASS | uploaded and reviewed in Agent workspace | notice131.md
+PASS | uploaded and reviewed in Agent workspace | order131.txt
+PASS | uploaded and reviewed in Agent workspace | layout0.csv
+PASS | uploaded and reviewed in Agent workspace | layout1.csv
+PASS | uploaded and reviewed in Agent workspace | layout2.csv
+PASS | uploaded and reviewed in Agent workspace | layout3.csv
+PASS | uploaded and reviewed in Agent workspace | layout4.csv
+PASS | uploaded and reviewed in Agent workspace | layout5.csv
+PASS | uploaded and reviewed in Agent workspace | layout6.csv
+PASS | uploaded and reviewed in Agent workspace | layout7.csv
+PASS | uploaded and reviewed in Agent workspace | rank131.md
+PASS | uploaded and reviewed in Agent workspace | u47141807200.csv
+PASS | uploaded and reviewed in Agent workspace | u76198445588.py
+PASS | uploaded and reviewed in Agent workspace | u42211904938.md
+PASS | uploaded and reviewed in Agent workspace | u26145368032.txt
+PASS | Learning insights at 1440
+PASS | Learning insights at 390
+PASS | active local neural ranking visible, no Javascript errors
+
+
+gate
+Running checks/verify_phase10.py
+
+Running checks/verify_phase8d.py
+Offline mode. Live Qwen checks are excluded.
+
+Regression suite
+........................................................................ [  2%]
+........................................................................ [  5%]
+........................................................................ [  8%]
+........................................................................ [ 10%]
+........................................................................ [ 13%]
+........................................................................ [ 16%]
+........................................................................ [ 19%]
+........................................................................ [ 21%]
+........................................................................ [ 24%]
+........................................................................ [ 27%]
+........................................................................ [ 30%]
+........................................................................ [ 32%]
+........................................................................ [ 35%]
+........................................................................ [ 38%]
+........................................................................ [ 40%]
+........................................................................ [ 43%]
+........................................................................ [ 46%]
+........................................................................ [ 49%]
+................s....................................................... [ 51%]
+........................................................................ [ 54%]
+........................................................................ [ 57%]
+........................................................................ [ 60%]
+........................................................................ [ 62%]
+........................................................................ [ 65%]
+........................................................................ [ 68%]
+........................................................................ [ 70%]
+........................................................................ [ 73%]
+........................................................................ [ 76%]
+........................................................................ [ 79%]
+........................................................................ [ 81%]
+........................................................................ [ 84%]
+........................................................................ [ 87%]
+........................................................................ [ 90%]
+........................................................................ [ 92%]
+........................................................................ [ 95%]
+........................................................................ [ 98%]
+.............................................                            [100%]
+=========================== short test summary info ============================
+SKIPPED [1] tests/test_llm_integration.py:6: Requires running local Ollama and installed model
+2636 passed, 1 skipped in 151.30s (0:02:31)
+
+Running PhoenixAI_8EF_Demo.py
+data_science / cold                      declined   declined   calls 1 -> 1
+data_science / supported                 verified   verified   calls 2 -> 2
+software_engineering / cold              declined   declined   calls 1 -> 1
+software_engineering / supported         verified   verified   calls 2 -> 2
+research_assistant / cold                declined   declined   calls 1 -> 1
+research_assistant / supported           verified   verified   calls 2 -> 2
+business_automation / cold               declined   declined   calls 1 -> 1
+business_automation / supported          verified   verified   calls 2 -> 2
+No grant                                 declined   declined   calls 1 -> 1
+Four domains / separate reviews          verified   verified   calls 7 -> 7
+Equally ranked phrases                   stopped    stopped    calls 1 -> 1
+Changed policy                           stopped    stopped    calls 1 -> 1
+One class despite earlier success        stopped    stopped    calls 2 -> 1
+Different citation lines                 declined   stopped    calls 1 -> 1
+PASS | 14 pairs, 5 verified per arm. One unproductive call avoided in this fixture.
+
+Running PhoenixAI_9_Demo.py
+data_science             prior 0-3 withheld | 4 verified across 2 contexts | 2 -> 1 calls
+software_engineering     prior 0-3 withheld | 4 verified across 2 contexts | 2 -> 1 calls
+research_assistant       prior 0-3 withheld | 4 verified across 2 contexts | 2 -> 1 calls
+business_automation      prior 0-3 withheld | 4 verified across 2 contexts | 2 -> 1 calls
+Declined proposal                  operator_declined
+Consumed review                    no_pending_review
+Policy updated after review        stale_review
+Ambiguous search                   no_unique_edit
+One-class target                   insufficient_classes
+Prior failed correction            counterexample
+PASS | 4 paired domains, 6 safeguards and a supervised four-domain chain.
+
+Running PhoenixAI_10_Demo.py
+First encounter                        verified   calls=8
+With prior experience                  verified   calls=4
+Ambiguity isolates one branch          partial    calls=2
+Replan remaining steps                 verified   calls=7
+Prerequisite changed at review         stopped    calls=2
+Decline and continue independent work  partial    calls=2
+Cancel all remaining work              stopped    calls=1
+One-call limit                         stopped    calls=1
+PASS | 8 scenarios, four domains, reviewed replanning and protected dependencies.
+Studio verification passed (offline)
+To open AutoCurix AI in a visible browser, run python -m autocurix

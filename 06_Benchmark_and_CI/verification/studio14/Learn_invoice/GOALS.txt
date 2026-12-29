@@ -1,0 +1,19 @@
+﻿Use a fresh lab. Run one file at a time in Agent workspace. The final file is the prediction test.
+
+Verify invoice learn0.txt
+
+Verify invoice learn1.txt
+
+Verify invoice learn2.txt
+
+Verify invoice learn3.txt
+
+Verify invoice learn4.txt
+
+Verify invoice learn5.txt
+
+Verify invoice learn6.txt
+
+Verify invoice learn7.txt
+
+Verify invoice learn58.txt

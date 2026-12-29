@@ -1,0 +1,19 @@
+﻿Use a fresh lab. Run one file at a time in Agent workspace. The final file is the prediction test.
+
+Research handbook in learn0.md
+
+Research handbook in learn1.md
+
+Research handbook in learn2.md
+
+Research handbook in learn3.md
+
+Research handbook in learn4.md
+
+Research cafe in learn5.md
+
+Research cafe in learn6.md
+
+Research cafe in learn7.md
+
+Research cafe in learn58.md

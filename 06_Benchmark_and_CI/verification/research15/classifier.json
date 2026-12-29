@@ -1,0 +1,112 @@
+[
+  {
+    "dataset": "load_iris",
+    "seed": 17,
+    "train": 111,
+    "held_out": 38,
+    "missing": 72,
+    "control": "NaN rejected",
+    "fit": "verified",
+    "training_only": true,
+    "accuracy": 0.894737
+  },
+  {
+    "dataset": "load_iris",
+    "seed": 29,
+    "train": 111,
+    "held_out": 38,
+    "missing": 53,
+    "control": "NaN rejected",
+    "fit": "verified",
+    "training_only": true,
+    "accuracy": 0.921053
+  },
+  {
+    "dataset": "load_iris",
+    "seed": 43,
+    "train": 111,
+    "held_out": 38,
+    "missing": 75,
+    "control": "NaN rejected",
+    "fit": "verified",
+    "training_only": true,
+    "accuracy": 0.973684
+  },
+  {
+    "dataset": "load_iris",
+    "seed": 67,
+    "train": 111,
+    "held_out": 38,
+    "missing": 68,
+    "control": "NaN rejected",
+    "fit": "verified",
+    "training_only": true,
+    "accuracy": 0.947368
+  },
+  {
+    "dataset": "load_iris",
+    "seed": 89,
+    "train": 111,
+    "held_out": 38,
+    "missing": 84,
+    "control": "NaN rejected",
+    "fit": "verified",
+    "training_only": true,
+    "accuracy": 0.921053
+  },
+  {
+    "dataset": "load_wine",
+    "seed": 17,
+    "train": 133,
+    "held_out": 45,
+    "missing": 277,
+    "control": "NaN rejected",
+    "fit": "verified",
+    "training_only": true,
+    "accuracy": 1.0
+  },
+  {
+    "dataset": "load_wine",
+    "seed": 29,
+    "train": 133,
+    "held_out": 45,
+    "missing": 266,
+    "control": "NaN rejected",
+    "fit": "verified",
+    "training_only": true,
+    "accuracy": 0.977778
+  },
+  {
+    "dataset": "load_wine",
+    "seed": 43,
+    "train": 133,
+    "held_out": 45,
+    "missing": 284,
+    "control": "NaN rejected",
+    "fit": "verified",
+    "training_only": true,
+    "accuracy": 0.911111
+  },
+  {
+    "dataset": "load_wine",
+    "seed": 67,
+    "train": 133,
+    "held_out": 45,
+    "missing": 267,
+    "control": "NaN rejected",
+    "fit": "verified",
+    "training_only": true,
+    "accuracy": 0.933333
+  },
+  {
+    "dataset": "load_wine",
+    "seed": 89,
+    "train": 133,
+    "held_out": 45,
+    "missing": 290,
+    "control": "NaN rejected",
+    "fit": "verified",
+    "training_only": true,
+    "accuracy": 0.977778
+  }
+]

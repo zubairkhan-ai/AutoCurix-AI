@@ -1,0 +1,3 @@
+﻿Debug scope14.py
+
+First try without examples. Expect syntax only. Then enter [[9,0],[10,1],[12,1]] to cover both branches.
