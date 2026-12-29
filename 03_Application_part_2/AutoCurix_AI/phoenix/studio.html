@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="session" content="__SESSION__"><title>AutoCurix AI · Studio</title>
+<link rel="icon" type="image/png" href="/autocurix.png">
+<link rel="stylesheet" href="/studio.css"><script defer src="/studio.js"></script></head>
+<body>
+<button id="shade" aria-label="Close navigation" data-act="menu"></button>
+<aside><div class="brand"><img src="/autocurix.png" alt="">AutoCurix<span>&nbsp;AI</span></div>
+<button class="chatNew" data-act="newchat"><svg aria-hidden="true" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.8" stroke-linejoin="round"><path d="M13 4H5Q3 4 3 6V19Q3 21 5 21H18Q20 21 20 19V12M17 3L21 7 12 16 8 16 8 12Z"/></svg>New chat</button>
+<button class="primary new" data-page="Home">＋ New task</button><nav></nav><section id="chatShelf" aria-label="Chat history"><input type="search" placeholder="Search chats" aria-label="Search chats" id="chatSearch"><small>Your chats</small><div id="chatList"></div></section>
+<div class="recent"><small>Recent runs</small><div id="recent"></div></div>
+<footer><button data-act="health" title="Refresh local model status"><i id="led"></i><span id="health">Checking Ollama…</span></button>
+<button data-act="help" id="help">Studio guide</button></footer></aside>
+<div class="shell"><header><button data-act="menu" id="menu" aria-label="Open navigation">☰</button><button id="back" data-act="back" hidden>← Back</button><span class="mast"><img src="/autocurix.png" alt="">AutoCurix AI</span><span class="slash">/</span><b id="crumb">Home</b><div class="spacer"></div><button id="active" data-page="Monitor"></button><button data-page="History" id="db" class="local">Local workspace</button></header>
+<main></main></div>
+<dialog><div class="row"><h2 id="title"></h2><button data-act="close" aria-label="Close">✕</button></div><div id="dialogbody"></div></dialog>
+<input type="file" hidden accept=".csv,.py,.md,.txt,.json,.pdf,.html" id="upload">
+<div id="toast" role="status" aria-live="polite"></div>
+<noscript>Enable JavaScript to use AutoCurix AI Studio.</noscript></body></html>
