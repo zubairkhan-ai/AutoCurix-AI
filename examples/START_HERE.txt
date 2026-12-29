@@ -1,0 +1,23 @@
+Studio 15 | Extra practice
+This folder contains sample input files only. Keep your installed project unchanged.
+Use the Agent workspace. Extract the download first. Import the input files as saved, without resaving, and never run the .py samples as scripts. Do not upload GOALS.txt or the instruction files.
+
+1. In 01_Recovery follow GOALS.txt and check the four outputs.
+2. Use WORKFLOW.txt to try them together. Keep all drafts unsent.
+3. In 02_Stop follow GOALS.txt. A clarification or blocked action is the correct result. Never alter a total just to get a pass.
+4. For 03_Learning use one fresh test workspace for all four folders. Stop Studio, then in the activated PowerShell project terminal run these lines once.
+
+$lab = Join-Path $env:TEMP ("Studio15_" + [guid]::NewGuid().ToString("N"))
+$env:PHOENIX_WORKSPACE = $lab
+$env:AUTOCURIX_NEURAL = "1"
+Write-Output $lab
+python -m autocurix
+
+Keep the printed folder path. Work through separator, python, research and invoice in that order. Each has a GOALS.txt. Run 21 through 28 separately and confirm each is checked. Inspect the first method for input 91. The last input tests ranking. Its correct output alone does not demonstrate that prior experience changed the choice.
+Open Learning insights and inspect Local neural ranking. Expect 9 distinct inputs for each of the four families after all runs, with the encoding family separate. For persistence stop Studio and run python -m autocurix again in the same shell without regenerating the folder name.
+A new PowerShell window restores your normal environment if you had no custom workspace. For a custom workspace restore your original path.
+These are local recovery tests. Live Qwen planning is tested separately from your project folder with the model online and the virtual environment active.
+
+$env:PHOENIX_MODEL = "qwen2.5:3b"
+$env:PHOENIX_LIVE_TEST = "1"
+python -m pytest tests/test_llm_integration.py checks/studio_live.py -v

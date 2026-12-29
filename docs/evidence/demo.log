@@ -1,0 +1,8 @@
+PASS | separator | 9 audited examples
+PASS | python | 9 audited examples
+PASS | research | 9 audited examples
+PASS | invoice | 9 audited examples
+PASS | encoding | eight CSVs and one research file | UTF-16 -> UTF-32
+PASS | handbook query | UTF-32 required on the selected path
+PASS | five active families after reopen | 9 distinct inputs each
+PASS | four-domain workflow | 9/9 checked | unsent summary

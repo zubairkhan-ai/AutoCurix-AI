@@ -1,0 +1,12 @@
+Import the four Recovery files first. In Workflows select Local experience and keep both recovery switches on. Paste the next five lines.
+
+Analyze sales.csv
+Debug cost.py
+Research reimbursement in returns.md
+Verify invoice bill.txt
+Then prepare a summary email from all checked results
+
+Arithmetic examples in Planner and verification settings
+[[2,3,5],[8,2,10],[-1,7,6],[5,0,5]]
+
+Review selected sources, build and approve. Expect nine checked steps and an unsent draft.

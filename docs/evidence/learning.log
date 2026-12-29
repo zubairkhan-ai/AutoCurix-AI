@@ -1,0 +1,6 @@
+PASS | separator | 9/9 audited | Read semicolon CSV -> Read pipe-separated CSV | validation 2/2
+PASS | python | 9/9 audited | Change one arithmetic operator -> Repair two expression operators | validation 2/2
+PASS | research | 9/9 audited | Match compound spellings in the source -> Match normalized Unicode terms | validation 2/2
+PASS | invoice | 9/9 audited | Parse grouped invoice amounts -> Read decimal-comma amounts | validation 2/2
+PASS | Reopened workspace after clearing the ranker cache. All four families active.
+PASS | 36/36 local inputs. All 4 first choices changed with neural ranking.

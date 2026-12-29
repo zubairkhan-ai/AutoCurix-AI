@@ -1,0 +1,89 @@
+Running checks/verify_phase10.py
+
+Running checks/verify_phase8d.py
+Offline mode. Live Qwen checks are excluded.
+
+Regression suite
+........................................................................ [  2%]
+........................................................................ [  5%]
+........................................................................ [  8%]
+........................................................................ [ 10%]
+........................................................................ [ 13%]
+........................................................................ [ 16%]
+........................................................................ [ 19%]
+........................................................................ [ 21%]
+........................................................................ [ 24%]
+........................................................................ [ 27%]
+........................................................................ [ 30%]
+........................................................................ [ 32%]
+........................................................................ [ 35%]
+........................................................................ [ 38%]
+........................................................................ [ 40%]
+........................................................................ [ 43%]
+........................................................................ [ 46%]
+........................................................................ [ 49%]
+................s....................................................... [ 51%]
+........................................................................ [ 54%]
+........................................................................ [ 57%]
+........................................................................ [ 60%]
+........................................................................ [ 62%]
+........................................................................ [ 65%]
+........................................................................ [ 68%]
+........................................................................ [ 70%]
+........................................................................ [ 73%]
+........................................................................ [ 76%]
+........................................................................ [ 79%]
+........................................................................ [ 81%]
+........................................................................ [ 84%]
+........................................................................ [ 87%]
+........................................................................ [ 90%]
+........................................................................ [ 92%]
+........................................................................ [ 95%]
+........................................................................ [ 98%]
+.............................................                            [100%]
+=========================== short test summary info ============================
+SKIPPED [1] tests/test_llm_integration.py:6: Requires running local Ollama and installed model
+2636 passed, 1 skipped in 115.47s (0:01:55)
+
+Running PhoenixAI_8EF_Demo.py
+data_science / cold                      declined   declined   calls 1 -> 1
+data_science / supported                 verified   verified   calls 2 -> 2
+software_engineering / cold              declined   declined   calls 1 -> 1
+software_engineering / supported         verified   verified   calls 2 -> 2
+research_assistant / cold                declined   declined   calls 1 -> 1
+research_assistant / supported           verified   verified   calls 2 -> 2
+business_automation / cold               declined   declined   calls 1 -> 1
+business_automation / supported          verified   verified   calls 2 -> 2
+No grant                                 declined   declined   calls 1 -> 1
+Four domains / separate reviews          verified   verified   calls 7 -> 7
+Equally ranked phrases                   stopped    stopped    calls 1 -> 1
+Changed policy                           stopped    stopped    calls 1 -> 1
+One class despite earlier success        stopped    stopped    calls 2 -> 1
+Different citation lines                 declined   stopped    calls 1 -> 1
+PASS | 14 pairs, 5 verified per arm. One unproductive call avoided in this fixture.
+
+Running PhoenixAI_9_Demo.py
+data_science             prior 0-3 withheld | 4 verified across 2 contexts | 2 -> 1 calls
+software_engineering     prior 0-3 withheld | 4 verified across 2 contexts | 2 -> 1 calls
+research_assistant       prior 0-3 withheld | 4 verified across 2 contexts | 2 -> 1 calls
+business_automation      prior 0-3 withheld | 4 verified across 2 contexts | 2 -> 1 calls
+Declined proposal                  operator_declined
+Consumed review                    no_pending_review
+Policy updated after review        stale_review
+Ambiguous search                   no_unique_edit
+One-class target                   insufficient_classes
+Prior failed correction            counterexample
+PASS | 4 paired domains, 6 safeguards and a supervised four-domain chain.
+
+Running PhoenixAI_10_Demo.py
+First encounter                        verified   calls=8
+With prior experience                  verified   calls=4
+Ambiguity isolates one branch          partial    calls=2
+Replan remaining steps                 verified   calls=7
+Prerequisite changed at review         stopped    calls=2
+Decline and continue independent work  partial    calls=2
+Cancel all remaining work              stopped    calls=1
+One-call limit                         stopped    calls=1
+PASS | 8 scenarios, four domains, reviewed replanning and protected dependencies.
+Studio verification passed (offline)
+To open AutoCurix AI in a visible browser, run python -m autocurix

@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AutoCurix AI Studio 15 — Learning from verified repairs</title>
+<meta name="description" content="Explore a local Python agent's recovery decisions across data, code, research and invoices. Compare four strategies on 600 synthetic files.">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#081424;color:#f4f8ff;font:17px/1.58 system-ui,sans-serif}main,nav,footer{max-width:1140px;width:91%;margin:auto}nav,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}nav{padding:23px 0;border-bottom:1px solid #29405a}nav div{display:flex;gap:24px;align-items:center}a{color:#66e8d5;text-underline-offset:4px}nav a{text-decoration:none;font-size:15px}nav b{font-size:21px;letter-spacing:-.7px}em{color:#60f1d5;font-style:normal}a:hover{text-decoration:underline}img{width:100%;display:block}h1,h2,h3{margin:0;line-height:1.13;letter-spacing:-.043em;text-wrap:balance}h1{font-size:clamp(36px,5.1vw,68px)}h2{font-size:clamp(30px,4vw,46px)}h3{font-size:26px}p{color:#bdcde1;max-width:75ch;margin:16px 0}.eyebrow{font:600 13px/1.6 monospace;letter-spacing:.13em;color:#60f1d5;text-transform:uppercase;margin:0 0 16px}section{padding:54px 0;border-bottom:1px solid #29405a}#intro{display:grid;grid-template-columns:1.52fr 1fr;gap:44px;align-items:center;background:radial-gradient(ellipse at 84% 52%,#193566,transparent 40%)}#intro p{font-size:19px}#intro img{max-width:400px;margin:auto}.actions{display:flex;flex-wrap:wrap;gap:10px;margin:26px 0 8px}button,.button{display:inline-block;font:600 15px/1.5 system-ui;cursor:pointer;border-radius:10px;padding:11px 19px;border:1px solid #405575;background:#13233b;color:#e9f3ff;text-decoration:none}button[aria-pressed=true],.primary{background:#61edd4;color:#061c29;border-color:#61edd4}button:hover,.button:hover{border-color:#61edd4;text-decoration:none}a:focus-visible,button:focus-visible{outline:3px solid orange;outline-offset:4px}.feature{display:grid;grid-template-columns:1fr 2.2fr;gap:32px;align-items:center;margin-top:27px}.feature img{border:1px solid #314965;border-radius:14px;background:#111c32}.feature .eyebrow{margin-bottom:10px}.chart{margin:28px 0}.metric{display:grid;grid-template-columns:190px 1fr 110px;align-items:center;gap:22px;margin:15px 0}.track{background:#203450;height:18px;border-radius:4px;overflow:hidden}.track span{display:block;height:100%;background:#90afe6}.metric:nth-child(3) span{background:#bfaaff}.metric:last-child span{background:#5bf2d5}.metric b{text-align:right;font:17px monospace}.small,footer{font-size:14px;color:#a9bdd6}details{margin-top:24px}summary{cursor:pointer;color:#60f1d5}details img{margin-top:20px}footer{padding:30px 0 52px}[hidden]{display:none!important}
+@media(max-width:780px){#intro,.feature{grid-template-columns:1fr;gap:18px}#intro{position:relative;background:none}#intro img{position:absolute;top:20px;right:0;width:66px}#intro .eyebrow{padding-right:69px;margin-bottom:30px}nav{gap:9px}nav div{gap:18px}nav a{font-size:14px}section{padding:37px 0}.metric{grid-template-columns:1fr auto;gap:6px;font-size:15px}.track{grid-row:2;grid-column:1/-1;height:12px}.metric b{font-size:15px}.actions{gap:7px}button,.button{padding:10px 12px;font-size:14px}#intro p{font-size:17px}}
+</style>
+</head>
+<body>
+<nav aria-label="Project"><b>AutoCurix <em>AI</em></b><div><a href="#explore">Walkthrough</a><a href="#study">Results</a><a hidden data-repo="">GitHub ↗</a></div></nav>
+<main>
+<section id="intro">
+<div><div class="eyebrow">Studio 15 &nbsp; / &nbsp; Local AI research</div>
+<h1>Can a CSV repair help an agent <em>read a document?</em></h1>
+<p>AutoCurix uses verified outcomes to choose which repair to try first. Follow one decision from a data file to a research citation.</p>
+<div class="actions"><a class="button primary" href="#explore">Explore the evidence ↓</a><a class="button" href="assets/walkthrough.mp4">Watch 48s walkthrough ↗</a></div>
+<div class="small">Recorded examples · Run the full Python application locally</div></div>
+<img src="assets/mark.png" alt="" width="400" style="height:auto">
+</section>
+<section id="explore"><div class="eyebrow">01 &nbsp; / &nbsp; Inside the workspace</div>
+<h2>Trace a decision</h2>
+<div class="actions" id="steps" aria-label="Example screens" role="group">
+<button aria-pressed="true">01 · Review</button><button aria-pressed="false">02 · Citation</button><button aria-pressed="false">03 · Stop</button><button aria-pressed="false">04 · Workflow</button><button aria-pressed="false">05 · Learning</button></div>
+<div class="feature"><div aria-live="polite"><h3 id="name">A new first choice</h3><p id="note">After eight CSV examples, the ranker moved UTF-32 ahead of UTF-16 for a Markdown file. A person still had to review the repair.</p><a id="open" href="assets/review.png">Open full screenshot ↗</a></div>
+<a id="zoom" href="assets/review.png"><img id="screen" src="assets/review.png" alt="Research proposal shows the earlier UTF-16 choice and the UTF-32 recommendation"></a></div>
+<details><summary>See the recovery architecture</summary><a href="assets/architecture.png"><img src="assets/architecture.png" alt="Select source, rank repairs, review, replay, check the result and store the audited history"></a></details>
+</section>
+<section id="study">
+<div class="eyebrow">02 &nbsp; / &nbsp; Offline recovery study</div>
+<h2>What changes with more attempts?</h2>
+<p>Each strategy saw 480 recoverable files and 120 cases that should stop. All four stopped on all 120 controls. Each attempt is one candidate method probe.</p>
+<div id="budgets" class="actions" role="group" aria-label="Method probe limit"><button aria-pressed="true">5 attempts</button><button aria-pressed="false">24 attempts</button></div>
+<div class="chart" id="chart"></div><p id="insight" aria-live="polite"></p>
+<div class="small">600 synthetic inputs across 40 recipes. These results cover the local recovery planner after tool selection. They do not estimate performance on arbitrary real-world failures.</div>
+<div class="actions"><a hidden class="button primary" data-repo="/blob/main/verification/research15/REPORT.md">Read the study ↗</a><a hidden class="button" data-repo="/blob/main/README.md#quick-start">Run Studio locally ↗</a></div>
+</section>
+</main><footer><span>AutoCurix AI Studio 15 · Research prototype</span><a href="#intro">Back to top ↑</a></footer>
+<script>
+const q=s=>document.querySelector(s);
+const match=location.hostname.match(/^([a-z0-9-]+)\.github\.io$/i),repo=location.pathname.split('/')[1];
+if(match && /^[a-z0-9_.-]+$/i.test(repo)){
+ document.querySelectorAll('[data-repo]').forEach(a=>{a.href='https://github.com/'+match[1]+'/'+repo+a.dataset.repo;a.hidden=false})
+}
+const steps=[
+ ['review','A new first choice','After eight CSV examples, the ranker moved UTF-32 ahead of UTF-16 for a Markdown file. A person still had to review the repair.','Research proposal shows the earlier UTF-16 choice and the UTF-32 recommendation'],
+ ['citation','A verifiable passage','The research tool quoted line 1. For the handbook query, omitting the UTF-32 step broke the check on this particular path.','Verified quotation and its source on line 1 of rank131.md'],
+ ['stop','An invoice that fails','The declared total of 1,700 conflicts with 1,500 plus 75. Studio asks for clarification and preserves the source amounts.','The invoice total mismatch stops the action for review'],
+ ['graph','Four domains, one summary','A sales file, a Python function, a policy and an invoice feed a nine-step workflow. Each branch has its own check. The summary stays unsent.','Execution graph showing four branches and a combined draft'],
+ ['learning','Five local rankers','At this checkpoint each ranker had seven training examples and two validation examples. The sample is small. Ollama weights stay unchanged.','Learning dashboard with five active ranking models']
+];
+function bind(id,fn){const buttons=document.querySelectorAll('#'+id+' button');buttons.forEach((b,i)=>b.onclick=()=>{buttons.forEach(other=>other.setAttribute('aria-pressed',String(other===b)));fn(i)})}
+bind('steps',i=>{const [pic,name,note,alt]=steps[i];q('#name').textContent=name;q('#note').textContent=note;q('#screen').alt=alt;q('#zoom').href=q('#open').href=q('#screen').src='assets/'+pic+'.png'});
+function plot(i){q('#chart').innerHTML=['Single dispatch','Specialist retry','Vector retrieval','Full local planner'].map((label,k)=>{const n=[[195,270,355,345],[255,480,480,480]][i][k];return '<div class="metric">'+label+'<div class="track"><span style="width:'+n/4.8+'%"></span></div><b>'+n+' / 480</b></div>'}).join('');
+q('#insight').textContent=i?'Retry, vector retrieval and the full planner tied. The full planner used slightly fewer probes than vector retrieval but more CPU time.':'The full planner recovered 75 more files than retry alone. Vector retrieval led the full planner by 10 files.'}
+plot(0);bind('budgets',plot)
+</script>
+</body></html>

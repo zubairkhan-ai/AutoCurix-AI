@@ -1,0 +1,17 @@
+Can an AI agent use what it learned from a broken CSV to read a research document?
+
+I tested that question in AutoCurix AI Studio 15, my final-year project on how agents recover from failures.
+
+I gave the data tool eight CSV files with two different text encodings. Later, when the research tool opened a Markdown file, the local ranker moved UTF-32 ahead of UTF-16. Studio showed the previous choice, the shared evidence and the exact line it recovered.
+
+That change happened without updating the language model's weights.
+
+The same application supports data analysis, Python arithmetic repair, cited research and invoice checks. One of my favorite tests is an invoice that doesn't add up. The system asks for clarification and keeps the original amounts intact.
+
+I also compared recovery strategies on 600 synthetic files, including 120 cases designed to stop. With a limit of five method attempts, the full planner recovered 345 of 480 recoverable inputs. Retry alone recovered 270. Vector retrieval did slightly better at 355.
+
+At 24 attempts, all three recovered 480. That result changed my next question. When does extra reasoning justify its cost?
+
+The walkthrough shows the experiment, its limits and what I want to test next. What real-world input failure would you try?
+
+#AIEngineering #AgenticAI #Python #MachineLearning #FinalYearProject

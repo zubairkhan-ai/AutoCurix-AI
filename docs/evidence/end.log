@@ -1,0 +1,1 @@
+PASS | Same inputs through both routes 78156 5 {('analysis', 'recovered'): 40, ('debug', 'recovered'): 40, ('research', 'recovered'): 40, ('invoice', 'recovered'): 40, ('analysis', 'stopped'): 10, ('debug', 'stopped'): 10, ('research', 'stopped'): 10, ('invoice', 'stopped'): 10}

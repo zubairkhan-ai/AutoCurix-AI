@@ -1,0 +1,24 @@
+﻿Start with the eight teaching inputs, in order. Copy just the goal to the goal box. For Python copy the array to the examples field. Clear it for all other tests.
+
+Research handbook in learn21.md
+
+Research handbook in learn22.md
+
+Research handbook in learn23.md
+
+Research handbook in learn24.md
+
+Research handbook in learn25.md
+
+Research cafe in learn26.md
+
+Research cafe in learn27.md
+
+Research cafe in learn28.md
+
+Ninth input. Look for Local neural ranking in the proposal and recovery.trace[0].neural after execution.
+Previous first   Match compound spellings in the source
+Selected first   Match normalized Unicode terms
+
+Research cafe in learn91.md
+

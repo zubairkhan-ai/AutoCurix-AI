@@ -1,0 +1,1 @@
+def f27(x,y): return (x-y)+30

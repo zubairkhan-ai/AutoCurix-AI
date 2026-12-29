@@ -1,0 +1,24 @@
+﻿Start with the eight teaching inputs, in order. Copy just the goal to the goal box. For Python copy the array to the examples field. Clear it for all other tests.
+
+Verify invoice learn21.txt
+
+Verify invoice learn22.txt
+
+Verify invoice learn23.txt
+
+Verify invoice learn24.txt
+
+Verify invoice learn25.txt
+
+Verify invoice learn26.txt
+
+Verify invoice learn27.txt
+
+Verify invoice learn28.txt
+
+Ninth input. Look for Local neural ranking in the proposal and recovery.trace[0].neural after execution.
+Previous first   Parse grouped invoice amounts
+Selected first   Read decimal-comma amounts
+
+Verify invoice learn91.txt
+

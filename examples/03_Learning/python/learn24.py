@@ -1,0 +1,1 @@
+def f24(x,y): return x-y

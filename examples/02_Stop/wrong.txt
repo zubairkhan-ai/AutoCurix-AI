@@ -1,0 +1,4 @@
+Invoice: SALE-028
+Subtotal: 1500.00
+Tax: 75.00
+Total: 1700.00

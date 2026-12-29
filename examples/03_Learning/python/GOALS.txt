@@ -1,0 +1,33 @@
+﻿Start with the eight teaching inputs, in order. Copy just the goal to the goal box. For Python copy the array to the examples field. Clear it for all other tests.
+
+Debug learn21.py
+[[2, 3, 5], [1, 1, 2], [-2, 7, 5], [0, 5, 5], [7, -3, 4]]
+
+Debug learn22.py
+[[2, 3, 5], [1, 1, 2], [-2, 7, 5], [0, 5, 5], [7, -3, 4]]
+
+Debug learn23.py
+[[2, 3, 5], [1, 1, 2], [-2, 7, 5], [0, 5, 5], [7, -3, 4]]
+
+Debug learn24.py
+[[2, 3, 5], [1, 1, 2], [-2, 7, 5], [0, 5, 5], [7, -3, 4]]
+
+Debug learn25.py
+[[2, 3, 5], [1, 1, 2], [-2, 7, 5], [0, 5, 5], [7, -3, 4]]
+
+Debug learn26.py
+[[2, 3, 145], [1, 1, 58], [-2, 7, 145], [0, 5, 145], [7, -3, 116]]
+
+Debug learn27.py
+[[2, 3, 150], [1, 1, 60], [-2, 7, 150], [0, 5, 150], [7, -3, 120]]
+
+Debug learn28.py
+[[2, 3, 155], [1, 1, 62], [-2, 7, 155], [0, 5, 155], [7, -3, 124]]
+
+Ninth input. Look for Local neural ranking in the proposal and recovery.trace[0].neural after execution.
+Previous first   Change one arithmetic operator
+Selected first   Repair two expression operators
+
+Debug learn91.py
+[[2, 3, 470], [1, 1, 188], [-2, 7, 470], [0, 5, 470], [7, -3, 376]]
+

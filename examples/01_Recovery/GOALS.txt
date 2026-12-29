@@ -1,0 +1,15 @@
+﻿Use Agent workspace. Import one test file at a time. Leave examples empty except for Python.
+
+Analyze sales.csv
+Expected  4 rows, 2 columns. qty has 1 missing value, 3 numbers and mean 20.
+
+Debug cost.py
+[[2,3,5],[8,2,10],[-1,7,6],[5,0,5]]
+Expected  Expected cost(x,y) = x + y. All 4 supplied examples pass static checks.
+
+Research reimbursement in returns.md
+Expected  Line 2. Refund requests must arrive within 14 days.
+
+Verify invoice bill.txt
+Expected  PKR 1575.00 for SALE-026. Unsent draft only.
+

@@ -1,0 +1,24 @@
+﻿Start with the eight teaching inputs, in order. Copy just the goal to the goal box. For Python copy the array to the examples field. Clear it for all other tests.
+
+Analyze learn21.csv
+
+Analyze learn22.csv
+
+Analyze learn23.csv
+
+Analyze learn24.csv
+
+Analyze learn25.csv
+
+Analyze learn26.csv
+
+Analyze learn27.csv
+
+Analyze learn28.csv
+
+Ninth input. Look for Local neural ranking in the proposal and recovery.trace[0].neural after execution.
+Previous first   Read semicolon CSV
+Selected first   Read pipe-separated CSV
+
+Analyze learn91.csv
+

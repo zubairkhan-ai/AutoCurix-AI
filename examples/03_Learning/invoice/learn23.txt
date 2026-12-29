@@ -1,0 +1,4 @@
+Invoice: I23
+Subtotal: 2,300.10
+Tax: 3.25
+Total: 2,303.35

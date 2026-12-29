@@ -1,0 +1,16 @@
+Linux x86_64 CPython 3.12.16
+numpy 2.3.5
+pandas 2.2.3
+scikit-learn 1.8.0
+openpyxl 3.1.5
+pyarrow 27.0.0
+optuna 4.9.0
+imbalanced-learn 0.14.2
+matplotlib 3.10.8
+pypdf 6.21.4
+scipy 1.17.0
+xgboost 3.5.0
+lightgbm 4.7.0
+catboost 1.2.10
+pytest 9.2.0
+Browser checks used Playwright and Chromium 143.0.7499.0 outside the application dependencies.

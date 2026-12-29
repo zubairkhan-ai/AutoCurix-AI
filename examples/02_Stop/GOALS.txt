@@ -1,0 +1,15 @@
+﻿Use Agent workspace. Import one test file at a time. Leave examples empty except for Python.
+
+Analyze ragged.csv
+Expected  STOP for review. Check row width.
+
+Debug conflict.py
+[[2,3,5],[2,3,9],[4,5,9]]
+Expected  STOP for review. The same input has two incompatible expected answers.
+
+Research warranty in absence.md
+Expected  STOP for review. No supporting passage for warranty.
+
+Verify invoice wrong.txt
+Expected  STOP for review. Total 1700.00 conflicts with 1500.00 + 75.00.
+

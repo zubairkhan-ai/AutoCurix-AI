@@ -1,0 +1,26 @@
+Frozen audits 96 held out 600
+Completed inputs 100
+Completed inputs 200
+Completed inputs 300
+Completed inputs 400
+Completed inputs 500
+Completed inputs 600
+5 A_single 195 / 480 wrong 0 safe 1 probes 3.6 diagnosis 0.94792
+5 B_retry 270 / 480 wrong 0 safe 1 probes 4.11667 diagnosis 0.94792
+5 C_vector 355 / 480 wrong 0 safe 1 probes 3.65 diagnosis 1
+5 D_full 345 / 480 wrong 0 safe 1 probes 3.55 diagnosis 1
+5 no_graph 345 / 480 wrong 0 safe 1 probes 3.55 diagnosis 1
+5 no_diagnosis 330 / 480 wrong 0 safe 1 probes 3.575 diagnosis None
+5 no_memory 295 / 480 wrong 0 safe 1 probes 4.03333 diagnosis 0.94792
+5 no_adaptive 335 / 480 wrong 0 safe 1 probes 3.73333 diagnosis 0.98958
+5 no_prevention 345 / 480 wrong 0 safe 1 probes 3.70833 diagnosis 1
+24 A_single 255 / 480 wrong 0 safe 1 probes 3.84167 diagnosis 1
+24 B_retry 480 / 480 wrong 0 safe 1 probes 5.09167 diagnosis 1
+24 C_vector 480 / 480 wrong 0 safe 1 probes 4.09167 diagnosis 1
+24 D_full 480 / 480 wrong 0 safe 1 probes 4.03333 diagnosis 1
+24 no_graph 480 / 480 wrong 0 safe 1 probes 4.03333 diagnosis 1
+24 no_diagnosis 480 / 480 wrong 0 safe 1 probes 4.20833 diagnosis None
+24 no_memory 480 / 480 wrong 0 safe 1 probes 4.93333 diagnosis 1
+24 no_adaptive 480 / 480 wrong 0 safe 1 probes 4.31667 diagnosis 1
+24 no_prevention 480 / 480 wrong 0 safe 1 probes 4.19167 diagnosis 1
+PASS | 600 distinct held-out inputs, 10800 paired trial receipts. Split, budget, outcomes and complete arm coverage verified.

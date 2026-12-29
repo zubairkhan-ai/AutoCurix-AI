@@ -1,0 +1,1 @@
+{"Invoice":"SALE-026","Subtotal":"PKR 1500.00","Tax":"PKR 75.00","Total":"PKR 1575.00"}
