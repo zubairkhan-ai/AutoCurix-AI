@@ -1,0 +1,15 @@
+Analyze u52270445283.csv
+Examples leave blank
+Expected units mean 8301
+
+Debug u54143191967.py
+Examples [[0, 0, 64], [1, 0, 64], [0, 1, 64], [1, 1, 75], [2, 3, 130], [-4, 2, -24], [5, -3, -101], [8, 9, 856]]
+Expected a*x*y+b*x+c*y+d with (a,b,c,d) = (11, 0, 0, 64)
+
+Research handbooks in u94117935593.md
+Examples leave blank
+Expected ('hand_book reference u94117935593 is valid for 4 days.', 4)
+
+Verify invoice u84141773251.txt
+Examples leave blank
+Expected {'invoice': 'u84141773251', 'subtotal': '5472.00', 'tax': '39.00', 'total': '5511.00', 'currency': 'PKR'}

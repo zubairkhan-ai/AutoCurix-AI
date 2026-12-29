@@ -1,0 +1,4 @@
+Invoice: AC-50
+Subtotal: 45.00
+Tax: 5.00
+Total: 50.00
